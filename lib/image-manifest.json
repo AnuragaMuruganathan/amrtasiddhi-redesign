@@ -1,0 +1,367 @@
+{
+ "abhyanga-wide": {
+  "h": 724,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-asset-024": {
+  "h": 853,
+  "lg": 1280,
+  "md": 768,
+  "w": 1280
+ },
+ "amrtasiddhi-asset-026": {
+  "h": 853,
+  "lg": 1280,
+  "md": 768,
+  "w": 1280
+ },
+ "amrtasiddhi-asset-058": {
+  "h": 853,
+  "lg": 1280,
+  "md": 768,
+  "w": 1280
+ },
+ "amrtasiddhi-asset-161": {
+  "h": 854,
+  "lg": 1280,
+  "md": 768,
+  "w": 1280
+ },
+ "amrtasiddhi-asset-216": {
+  "h": 960,
+  "lg": 1280,
+  "md": 768,
+  "w": 1280
+ },
+ "amrtasiddhi-asset-267": {
+  "h": 853,
+  "lg": 1280,
+  "md": 768,
+  "w": 1280
+ },
+ "amrtasiddhi-picture-0009": {
+  "h": 768,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-picture-0022": {
+  "h": 1017,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "amrtasiddhi-picture-0023": {
+  "h": 683,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-picture-0065": {
+  "h": 683,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-picture-0068": {
+  "h": 699,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-picture-0092": {
+  "h": 2000,
+  "lg": 1440,
+  "md": 768,
+  "w": 3000
+ },
+ "amrtasiddhi-picture-0119": {
+  "h": 686,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-picture-0123": {
+  "h": 683,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-picture-0135": {
+  "h": 768,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-picture-0191": {
+  "h": 683,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-picture-0219": {
+  "h": 683,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "amrtasiddhi-picture-0235": {
+  "h": 961,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "atmosphere3": {
+  "h": 1019,
+  "lg": 1400,
+  "md": 768,
+  "w": 1400
+ },
+ "bu-desak-e884a722": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "bu-sally-663b536a": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "deluxe-bungalow": {
+  "h": 683,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "deluxeroom-balcony2-edited": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "deluxeroom-terrace3": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "dr-k-64eb0034": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "dr-r-29e736f7": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "dr-sujatha-cut-2-scaled": {
+  "h": 2560,
+  "lg": 1440,
+  "md": 768,
+  "w": 2558
+ },
+ "dr-v-930606ae": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "dscf1567": {
+  "h": 800,
+  "lg": 1200,
+  "md": 768,
+  "w": 1200
+ },
+ "dscf1719": {
+  "h": 533,
+  "lg": 798,
+  "w": 798
+ },
+ "dscf7333": {
+  "h": 533,
+  "lg": 798,
+  "w": 798
+ },
+ "dscf7611-jpg-scaled-7ba460ad": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "elakizhi": {
+  "h": 934,
+  "lg": 1400,
+  "md": 768,
+  "w": 1400
+ },
+ "garden-security-2-scaled-0ab6203e": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "hedy-hk-supervisor-scaled-362e892f": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "house-keeping-team-2-scaled-ef0f363a": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "img-7316-jpg-scaled-55aed3be": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "joglo": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "kitchen-team-4-scaled-742c0073": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "marma-drremil-scaled": {
+  "h": 1707,
+  "lg": 1440,
+  "md": 768,
+  "w": 2560
+ },
+ "med-1-b8d7c3e7": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "mediaroom3": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "mg-7957": {
+  "h": 533,
+  "lg": 800,
+  "w": 800
+ },
+ "office-1-474fb01d": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "p1011246": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "pavitra-1-scaled-f20a7d6e": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "pizhychil-wide2-1": {
+  "h": 906,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "portrait-driver1-cut-scaled": {
+  "h": 2560,
+  "lg": 1440,
+  "md": 768,
+  "w": 2560
+ },
+ "profile-frank": {
+  "h": 800,
+  "lg": 800,
+  "w": 800
+ },
+ "pulsdiagnose-bg": {
+  "h": 683,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "room5-2": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "rooms-joglo-scaled": {
+  "h": 1722,
+  "lg": 1440,
+  "md": 768,
+  "w": 2560
+ },
+ "shirodhara2-wide": {
+  "h": 852,
+  "lg": 1024,
+  "md": 768,
+  "w": 1024
+ },
+ "spices2": {
+  "h": 933,
+  "lg": 1400,
+  "md": 768,
+  "w": 1400
+ },
+ "spices3": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "standard5": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "superiorroom-balcony": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "therapist-2-scaled-db0e3fa2": {
+  "h": 400,
+  "lg": 400,
+  "w": 400
+ },
+ "twindeluxe-outside": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "twindeluxe-outsidej-b-edited": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "twindeluxea-5-a": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "twinvillaa-5": {
+  "h": 960,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ },
+ "ubtan4-wide2": {
+  "h": 915,
+  "lg": 1440,
+  "md": 768,
+  "w": 1440
+ }
+}

@@ -1,26 +1,400 @@
 @import "tailwindcss";
 
+/* ───────────────────────── Tokens ─────────────────────────
+   Brand: sage from the original theme, gold from the logo peak.
+   One family: Raleway (the logo's typeface), bold + light pairing
+   mirrors the logo's "AMRTA" / "SIDDHI".                              */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ink: #181716;
+  --ink-soft: #4a4f49;
+  --sage: #758574;
+  --sage-deep: #5d6a5c;
+  --sage-dark: #3d473c;
+  --sage-mist: #e4e7e2;
+  --gold: #c3911a;
+  --gold-light: #f1db8f;
+  --gold-pale: #f6e6b0; /* gold text on sage panels (AA 4.5:1) */
+  --gold-text: #8a6410;
+  --ivory: #f7f4ec;
+  --paper: #ffffff;
+
+  --header-h: 80px;
+  --header-offset: 0px; /* header is not sticky */
+  --footer-h: 240px; /* real value written by <FooterHeight /> */
+  --gutter: clamp(16px, 3.4vw, 48px);
+  --max: 1440px;
+  --section-y: clamp(24px, 4.6vh, 48px);
+  --tile-gap: 4px;
+  --nav-size: 16px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-sage: var(--sage);
+  --color-sage-deep: var(--sage-deep);
+  --color-sage-dark: var(--sage-dark);
+  --color-sage-mist: var(--sage-mist);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-pale: var(--gold-pale);
+  --color-gold-text: var(--gold-text);
+  --color-ivory: var(--ivory);
+  --color-paper: var(--paper);
+  --font-sans: var(--font-raleway), Arial, Helvetica, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
+@media (max-width: 767px) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --header-h: 64px;
   }
 }
 
+@layer base {
+/* ───────────────────────── Base ───────────────────────── */
+html {
+  scroll-padding-top: var(--header-offset);
+  -webkit-text-size-adjust: 100%;
+  color-scheme: light;
+}
+@media (pointer: fine) {
+  html {
+    overscroll-behavior: none;
+  }
+}
+a,
+button,
+summary,
+label,
+[role="tab"] {
+  touch-action: manipulation;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  font-feature-settings: "lnum" 1, "pnum" 1;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: clip;
+}
+main {
+  display: block;
+}
+main > section {
+  position: relative;
+  overflow: clip;
+  scroll-margin-top: var(--header-offset);
+}
+img {
+  max-width: 100%;
+}
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+::selection {
+  background: var(--gold-light);
+  color: var(--ink);
+}
+
+}
+
+@layer components {
+/* ───────────────────────── Frames ─────────────────────────
+   On desktop/laptop every section is exactly one screen.
+   The hero shares the first screen with the header; the last
+   section shares the final screen with the footer.             */
+.frame,
+.frame-hero,
+.frame-last {
+  display: grid;
+}
+@media (min-width: 1024px) and (min-height: 600px) {
+  .frame {
+    height: 100svh;
+  }
+  .frame-hero {
+    height: calc(100svh - var(--header-h));
+  }
+  .frame-last {
+    height: calc(100svh - var(--footer-h));
+  }
+}
+.wrap {
+  width: 100%;
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.pad-y {
+  padding-block: var(--section-y);
+}
+
+/* ───────────────────────── Type ───────────────────────── */
+.h-display {
+  font-weight: 700;
+  font-size: clamp(2.25rem, min(4.4vw, 7.4vh), 4.25rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.h-section {
+  font-weight: 700;
+  font-size: clamp(1.85rem, min(3.1vw, 5.6vh), 3.1rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.h-card {
+  font-weight: 700;
+  font-size: clamp(1.15rem, min(1.5vw, 2.7vh), 1.45rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.light {
+  font-weight: 300;
+}
+.lede {
+  font-size: clamp(1rem, min(1.2vw, 2.2vh), 1.175rem);
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 54ch;
+  text-wrap: pretty;
+}
+.on-dark .lede,
+.lede.on-dark {
+  color: rgb(255 255 255 / 0.86);
+}
+
+/* ───────────────────────── Buttons ───────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 24px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  border-radius: 2px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  transition:
+    color 300ms var(--ease-out),
+    box-shadow 300ms var(--ease-out),
+    transform 200ms var(--ease-out);
+  cursor: pointer;
+  white-space: nowrap;
+}
+/* Hover: a fill sweeps in from the left (out to the right on leave). */
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--btn-sweep, transparent);
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 420ms var(--ease-out);
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn-gold {
+  background: var(--gold);
+  color: var(--ink);
+  --btn-sweep: #d9a730;
+}
+.btn-sage {
+  background: var(--sage-deep);
+  color: #fff;
+  --btn-sweep: var(--sage-dark);
+}
+.btn-line {
+  box-shadow: inset 0 0 0 1.5px currentColor;
+  --btn-sweep: var(--ink);
+}
+.on-dark .btn-line {
+  --btn-sweep: #fff;
+}
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+.btn .arrow {
+  transition: transform 300ms var(--ease-out);
+}
+.btn:hover .arrow {
+  transform: translateX(4px);
+}
+
+/* Text link with a drawn underline on hover */
+.link-draw {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1.5px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 260ms var(--ease-out);
+}
+.link-draw:hover,
+.link-draw:focus-visible {
+  background-size: 100% 1.5px;
+}
+
+/* ───────────────────────── Media ───────────────────────── */
+.media {
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+  background: var(--sage-mist);
+}
+.media > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.media > img {
+  transition: transform 900ms var(--ease-out);
+}
+a:focus-visible > .media > img {
+  transform: scale(1.05);
+}
+
+/* ───────────────────────── Hover (mouse only) ─────────────────────────
+   Every effect stays inside its own box: nothing lifts, grows past its
+   frame or covers a neighbour. Touch screens never see sticky states.     */
+@media (hover: hover) and (pointer: fine) {
+  /* Photos ease in closer inside their frame. */
+  .media:hover > img,
+  .group:hover .media > img,
+  a:hover > .media > img {
+    transform: scale(1.05);
+  }
+  /* Header menu: underline draws in from the left. */
+  .nav-item {
+    position: relative;
+  }
+  .nav-item::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: calc(50% - 16px);
+    height: 1.5px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right center;
+    transition: transform 320ms var(--ease-out);
+  }
+  .nav-item:hover::after,
+  .nav-item[aria-expanded="true"]::after,
+  .nav-item[aria-current="page"]::after {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+  /* Dropdown and footer links: label nudges right. */
+  .nudge {
+    transition: transform 260ms var(--ease-out);
+  }
+  a:hover > .nudge,
+  a:hover.nudge {
+    transform: translateX(4px);
+  }
+  /* FAQ rows: the plus warms to gold. */
+  summary:hover .plus {
+    background: var(--gold-light);
+  }
+}
+.plus {
+  transition:
+    transform 220ms var(--ease-out),
+    background-color 220ms var(--ease-out);
+}
+
+/* The logo's peak, used as the one recurring motif */
+.peak-mask {
+  -webkit-mask: url("/images/peak.svg") center / contain no-repeat;
+  mask: url("/images/peak.svg") center / contain no-repeat;
+}
+
+/* ───────────────────────── Marquee (reviews) ───────────────────────── */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 70s linear infinite;
+}
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    overflow-x: auto;
+  }
+  .marquee-track {
+    animation: none;
+  }
+}
+
+/* ───────────────────────── Details / FAQ ───────────────────────── */
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .plus {
+  transform: rotate(45deg);
+}
+
+/* Thin scrollbars for in-section scroll areas */
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--sage) transparent;
+}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Outline-button hover colours sit outside the layers on purpose: the button
+   carries a text-colour utility (text-ink / text-white), which would otherwise
+   win and leave dark text on the dark sweep. */
+.btn-line:hover,
+.btn-line:focus-visible {
+  color: #fff;
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+.on-dark .btn-line:hover,
+.on-dark .btn-line:focus-visible {
+  color: var(--sage-dark);
+  box-shadow: inset 0 0 0 1.5px #fff;
 }

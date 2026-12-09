@@ -1,0 +1,35 @@
+{
+  "site": "amrtasiddhi",
+  "originalUrl": "https://amrtasiddhi.com/",
+  "originalDomain": "amrtasiddhi.com",
+  "siteType": "multi-page",
+  "industry": "ayurvedic-medical-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Raleway", "allowed": ["Raleway"], "maxFamilies": 1 },
+  "colours": { "brand": ["#758574", "#c3911a"], "maxBrandColours": 2 },
+  "header": { "behaviour": "non-sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "subtle", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": ["#82 Geometric Minimalism"],
+    "layout": ["#28 Bento Editorial", "#63 Split-Screen Layout"],
+    "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "User: spacing between tiles/sections must not exceed 5px -> --tile-gap 4px, sections edge to edge.",
+    "User: no play/pause buttons and no slide numbers on slideshows or moving images.",
+    "Original site has three office phone numbers; footer number +62 361 95856288 used.",
+    "Headline 'starting from' prices are kept exactly as the original shows them."
+  ]
+}

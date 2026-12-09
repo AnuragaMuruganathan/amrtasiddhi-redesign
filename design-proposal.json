@@ -1,0 +1,13 @@
+{
+  "site": "amrtasiddhi",
+  "industry": "ayurvedic-medical-retreat",
+  "style": { "primary": "#13 Contemporary Editorial", "supporting": ["#82 Geometric Minimalism"], "layout": ["#28 Bento Editorial", "#63 Split-Screen Layout"], "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Raleway"],
+  "palette": ["#758574", "#c3911a"],
+  "hero": "split: ivory panel with bold/light kinetic heading echoing the logo's AMRTA/SIDDHI weights, crossfading photo column without controls",
+  "sections": ["split hero", "welcome bento with physician portrait", "program switcher on sage", "photo split with promise grid and service chips", "room photo mosaic", "captioned amenity grid", "two-row drifting review band", "location split", "compact footer"],
+  "motifs": ["logo peak (rounded gold triangle) as list marker and mark"],
+  "components": ["ProgramSwitcher", "OptionTabs", "KineticHeading", "ReviewMarquee", "EnquiryForm"],
+  "header": "non-sticky, logo left, dropdowns with original program/service icons, gold Enquire button",
+  "footer": "compact four-column on dark sage"
+}

@@ -1,7 +1,6 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -11,6 +10,11 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+  // Images are pre-sized and compressed to WebP at build-prep time
+  // (scripts/optimize-images.py), so the hosted optimizer is never used.
+  images: {
+    unoptimized: true,
   },
 };
 
